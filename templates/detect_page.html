@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>SpyVision Detection</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<nav>
+
+<h2>SpyVision</h2>
+
+<ul>
+
+<li><a href="/">Home</a></li>
+<li><a href="/about">About</a></li>
+<li><a href="/login">Logout</a></li>
+
+</ul>
+
+</nav>
+
+<div class="camera-box">
+
+<h1>Hidden Camera Scanner</h1>
+
+<video id="video" autoplay></video>
+
+<br><br>
+
+<button onclick="startCamera()">Start Camera</button>
+
+<button onclick="detect()">Detect Camera</button>
+
+<h2 id="result">Result will appear here</h2>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+
+</html>
